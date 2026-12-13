@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API de episodios Ladybug</title>
+  <style>
+    body {
+      margin: 0; padding: 30px 16px;
+      font-family: Verdana, sans-serif; color: #111;
+      background-color: #d7141a;
+      background-image: radial-gradient(circle, #111 28px, transparent 29px),
+                        radial-gradient(circle, #111 18px, transparent 19px);
+      background-size: 230px 230px, 170px 170px;
+      background-position: 20px 40px, 110px 130px;
+    }
+    main { max-width: 720px; margin: auto; background: #fff; border: 3px solid #111; padding: 24px 30px; }
+    h1 { margin-top: 0; }
+    h2 { font-size: 18px; border-bottom: 2px solid #d7141a; padding-bottom: 4px; margin-top: 28px; }
+    a { color: #b00d12; font-family: Consolas, monospace; font-size: 16px; }
+    li { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>API de episodios de Ladybug</h1>
+  <p>Aquí puedes consultar los episodios guardados en la base de datos.
+     Solo se puede leer, no se puede modificar nada.
+     Haz clic en un ejemplo o cambia los valores en la barra de direcciones.</p>
+
+  <h2>Ver la lista de episodios</h2>
+  <ul>
+    <li>Todos (20 por página)<br><a href="/episodes">/episodes</a></li>
+    <li>Por temporada<br><a href="/episodes?season=1">/episodes?season=1</a></li>
+    <li>Por año de estreno<br><a href="/episodes?year=2015">/episodes?year=2015</a></li>
+    <li>Por escritor<br><a href="/episodes?writer=Thibaudeau">/episodes?writer=Thibaudeau</a></li>
+    <li>Buscar en el título<br><a href="/episodes?search=bubbler">/episodes?search=bubbler</a></li>
+    <li>Paginación: 5 resultados, página 2<br><a href="/episodes?limit=5&amp;page=2">/episodes?limit=5&amp;page=2</a></li>
+  </ul>
+
+  <h2>Ver un solo episodio</h2>
+  <ul>
+    <li>Por su código de producción<br><a href="/episodes/101">/episodes/101</a></li>
+    <li>Si no existe, responde error 404<br><a href="/episodes/999">/episodes/999</a></li>
+  </ul>
+
+  <h2>Estadísticas</h2>
+  <ul>
+    <li>Episodios y audiencia promedio por temporada<br><a href="/stats/seasons">/stats/seasons</a></li>
+  </ul>
+</main>
+</body>
+</html>
