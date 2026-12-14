@@ -1,0 +1,3397 @@
+[{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6279"
+  },
+  "production_code": 101,
+  "air_date_fr": "2015-10-19",
+  "air_date_us": "2015-12-20",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 1,
+  "episode_overall": 1,
+  "season": 1,
+  "title_en": "Stormy Weather",
+  "title_fr": "Climatika",
+  "us_viewers": 1.47,
+  "written_by": [
+    "Fred Lenoir"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba627a"
+  },
+  "production_code": 109,
+  "air_date_fr": "2015-10-20",
+  "air_date_us": "2015-12-06",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 2,
+  "episode_overall": 2,
+  "season": 1,
+  "title_en": "The Bubbler",
+  "title_fr": "Le Bulleur",
+  "us_viewers": 1.4,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba627b"
+  },
+  "production_code": 115,
+  "air_date_fr": "2015-10-21",
+  "air_date_us": "2016-01-10",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 3,
+  "episode_overall": 3,
+  "season": 1,
+  "title_en": "The Pharaoh",
+  "title_fr": "Le Pharaon",
+  "us_viewers": 1.11,
+  "written_by": [
+    "Cédric Bacconnier"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba627c"
+  },
+  "production_code": 103,
+  "air_date_fr": "2015-10-22",
+  "air_date_us": "2016-01-17",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 4,
+  "episode_overall": 4,
+  "season": 1,
+  "title_en": "Lady Wifi",
+  "title_fr": null,
+  "us_viewers": 1.43,
+  "written_by": [
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba627d"
+  },
+  "production_code": 116,
+  "air_date_fr": "2015-10-23",
+  "air_date_us": "2015-12-27",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 5,
+  "episode_overall": 5,
+  "season": 1,
+  "title_en": "Timebreaker",
+  "title_fr": "Chronogirl",
+  "us_viewers": 1.17,
+  "written_by": [
+    "Sébastien Thibaudeau",
+    "Michaël Delachenal"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba627e"
+  },
+  "production_code": 106,
+  "air_date_fr": "2015-10-23",
+  "air_date_us": "2015-12-13",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 6,
+  "episode_overall": 6,
+  "season": 1,
+  "title_en": "Mr. Pigeon",
+  "title_fr": "M. Pigeon",
+  "us_viewers": 1.09,
+  "written_by": [
+    "Guillaume Mautalent",
+    "Sébastien Oursel"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba627f"
+  },
+  "production_code": 102,
+  "air_date_fr": "2015-10-26",
+  "air_date_us": "2016-01-24",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 7,
+  "episode_overall": 7,
+  "season": 1,
+  "title_en": "The Evillustrator",
+  "title_fr": "Le Dessinateur",
+  "us_viewers": 1.18,
+  "written_by": [
+    "Matthieu Choquet"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6280"
+  },
+  "production_code": 111,
+  "air_date_fr": "2015-10-27",
+  "air_date_us": "2016-01-31",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 8,
+  "episode_overall": 8,
+  "season": 1,
+  "title_en": "Rogercop",
+  "title_fr": null,
+  "us_viewers": 1.18,
+  "written_by": [
+    "Denis Bardiau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6281"
+  },
+  "production_code": 108,
+  "air_date_fr": "2015-10-28",
+  "air_date_us": "2016-01-03",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 9,
+  "episode_overall": 9,
+  "season": 1,
+  "title_en": "Copycat",
+  "title_fr": "L'Imposteur",
+  "us_viewers": 1.29,
+  "written_by": [
+    "Sébastien Thibaudeau",
+    "Pascal Boutboul"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6282"
+  },
+  "production_code": 105,
+  "air_date_fr": "2015-10-29",
+  "air_date_us": "2016-02-07",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 10,
+  "episode_overall": 10,
+  "season": 1,
+  "title_en": "Dark Cupid",
+  "title_fr": "[",
+  "us_viewers": 1.27,
+  "written_by": [
+    "Régis Jaulin"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6283"
+  },
+  "production_code": 117,
+  "air_date_fr": "2015-10-30",
+  "air_date_us": "2016-02-21",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 11,
+  "episode_overall": 11,
+  "season": 1,
+  "title_en": "Horrificator",
+  "title_fr": "[",
+  "us_viewers": 1.13,
+  "written_by": [
+    "Fred Lenoir"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6284"
+  },
+  "production_code": 114,
+  "air_date_fr": "2015-12-06",
+  "air_date_us": "2016-02-28",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 12,
+  "episode_overall": 12,
+  "season": 1,
+  "title_en": "Darkblade",
+  "title_fr": "[",
+  "us_viewers": 1.06,
+  "written_by": [
+    "Matthieu Choquet",
+    "Léonie de Rudder"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6285"
+  },
+  "production_code": 119,
+  "air_date_fr": "2015-12-13",
+  "air_date_us": "2016-05-07",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 13,
+  "episode_overall": 13,
+  "season": 1,
+  "title_en": "The Mime",
+  "title_fr": "[",
+  "us_viewers": 1.13,
+  "written_by": [
+    "Thomas Astruc",
+    "François Charpiat",
+    "Michaël Delachenal",
+    "Karine Lollichon",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6286"
+  },
+  "production_code": 125,
+  "air_date_fr": "2016-01-10",
+  "air_date_us": "2016-09-10",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 14,
+  "episode_overall": 14,
+  "season": 1,
+  "title_en": "Kung Food",
+  "title_fr": "[",
+  "us_viewers": 0.93,
+  "written_by": [
+    "Matthieu Choquet",
+    "Fred Lenoir"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6287"
+  },
+  "production_code": 112,
+  "air_date_fr": "2016-01-17",
+  "air_date_us": "2016-09-24",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 15,
+  "episode_overall": 15,
+  "season": 1,
+  "title_en": "Gamer",
+  "title_fr": "[",
+  "us_viewers": 1.19,
+  "written_by": [
+    "Guillaume Mautalent",
+    "Sébastien Oursel"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6288"
+  },
+  "production_code": 113,
+  "air_date_fr": "2016-01-24",
+  "air_date_us": "2016-08-13",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 16,
+  "episode_overall": 16,
+  "season": 1,
+  "title_en": "Animan",
+  "title_fr": null,
+  "us_viewers": 1.18,
+  "written_by": [
+    "Cédric Perrin",
+    "Jean-Christophe Hervé"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6289"
+  },
+  "production_code": 124,
+  "air_date_fr": "2016-01-31",
+  "air_date_us": "2016-10-15",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 17,
+  "episode_overall": 17,
+  "season": 1,
+  "title_en": "Antibug",
+  "title_fr": "[",
+  "us_viewers": 0.96,
+  "written_by": [
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba628a"
+  },
+  "production_code": 118,
+  "air_date_fr": "2016-02-07",
+  "air_date_us": "2016-10-08",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 18,
+  "episode_overall": 18,
+  "season": 1,
+  "title_en": "The Puppeteer",
+  "title_fr": "[",
+  "us_viewers": 0.99,
+  "written_by": [
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba628b"
+  },
+  "production_code": 121,
+  "air_date_fr": "2016-02-21",
+  "air_date_us": "2016-10-01",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 19,
+  "episode_overall": 19,
+  "season": 1,
+  "title_en": "Reflekta",
+  "title_fr": null,
+  "us_viewers": 0.91,
+  "written_by": [
+    "Sophie Lodwitz",
+    "Eve Pisler"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba628c"
+  },
+  "production_code": 120,
+  "air_date_fr": "2016-02-28",
+  "air_date_us": "2016-09-03",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 20,
+  "episode_overall": 20,
+  "season": 1,
+  "title_en": "Guitar Villain",
+  "title_fr": "[",
+  "us_viewers": 1.01,
+  "written_by": [
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba628d"
+  },
+  "production_code": 107,
+  "air_date_fr": "2016-03-13",
+  "air_date_us": "2016-08-27",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 21,
+  "episode_overall": 21,
+  "season": 1,
+  "title_en": "Pixelator",
+  "title_fr": "[",
+  "us_viewers": 1.13,
+  "written_by": [
+    "Guillaume Mautalent",
+    "Sébastien Oursel"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba628e"
+  },
+  "production_code": 104,
+  "air_date_fr": "2016-03-20",
+  "air_date_us": "2016-05-14",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 22,
+  "episode_overall": 22,
+  "season": 1,
+  "title_en": "Princess Fragrance",
+  "title_fr": "[",
+  "us_viewers": 1.11,
+  "written_by": [
+    "Matthieu Choquet",
+    "Léonie De Rudder"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba628f"
+  },
+  "production_code": 110,
+  "air_date_fr": "2016-03-27",
+  "air_date_us": "2016-08-20",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 23,
+  "episode_overall": 23,
+  "season": 1,
+  "title_en": "Simon Says",
+  "title_fr": "Jackady",
+  "us_viewers": 0.86,
+  "written_by": [
+    "Fred Lenoir"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6290"
+  },
+  "production_code": 126,
+  "air_date_fr": "2016-04-03",
+  "air_date_us": "2016-10-22",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 24,
+  "episode_overall": 24,
+  "season": 1,
+  "title_en": "Volpina",
+  "title_fr": null,
+  "us_viewers": 0.96,
+  "written_by": [
+    "Matthieu Choquet",
+    "Léonie de Rudder"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6291"
+  },
+  "production_code": 122,
+  "air_date_fr": "2016-10-30",
+  "air_date_us": "2016-08-06",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 25,
+  "episode_overall": 25,
+  "season": 1,
+  "title_en": "Ladybug & Cat Noir",
+  "title_fr": "– Origins, Part 1",
+  "us_viewers": 0.97,
+  "written_by": [
+    "Thomas Astruc",
+    "Quentin",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6292"
+  },
+  "production_code": 123,
+  "air_date_fr": "2016-10-30",
+  "air_date_us": "2016-08-06",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 26,
+  "episode_overall": 26,
+  "season": 1,
+  "title_en": "Stoneheart",
+  "title_fr": "– Origins, Part 2",
+  "us_viewers": 0.97,
+  "written_by": [
+    "Thomas Astruc",
+    "Quentin",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6293"
+  },
+  "production_code": 226,
+  "air_date_fr": "2016-12-11",
+  "air_date_us": "2016-12-20",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 1,
+  "episode_overall": 27,
+  "season": 2,
+  "title_en": "A Christmas Special / Santa Claws",
+  "title_fr": "Pire Noël",
+  "us_viewers": null,
+  "written_by": [
+    "Story by",
+    ": Jeremy Zag",
+    "Teleplay by",
+    ": Thomas Astruc, Fred Lenoir & Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6294"
+  },
+  "production_code": 201,
+  "air_date_fr": "2017-10-26",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc [ 6 ] Wilfried Pain",
+  "episode_in_season": 2,
+  "episode_overall": 28,
+  "season": 2,
+  "title_en": "The Collector",
+  "title_fr": "Le Collectionneur",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau",
+    "[",
+    "6",
+    "]"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6295"
+  },
+  "production_code": 204,
+  "air_date_fr": "2017-10-27",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 3,
+  "episode_overall": 29,
+  "season": 2,
+  "title_en": "Despair Bear",
+  "title_fr": "Doudou Vilain",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Nolwenn Pierre",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6296"
+  },
+  "production_code": 202,
+  "air_date_fr": "2017-10-29",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc [ 74 ] Christelle Abgrall",
+  "episode_in_season": 4,
+  "episode_overall": 30,
+  "season": 2,
+  "title_en": "Prime Queen",
+  "title_fr": "Audimatrix",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau",
+    "[",
+    "74",
+    "]"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6297"
+  },
+  "production_code": 208,
+  "air_date_fr": "2017-10-30",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Benoît Boucher",
+  "episode_in_season": 5,
+  "episode_overall": 31,
+  "season": 2,
+  "title_en": "Befana",
+  "title_fr": "La Béfana",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6298"
+  },
+  "production_code": 207,
+  "air_date_fr": "2017-11-01",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 6,
+  "episode_overall": 32,
+  "season": 2,
+  "title_en": "Riposte",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6299"
+  },
+  "production_code": 211,
+  "air_date_fr": "2017-11-03",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 7,
+  "episode_overall": 33,
+  "season": 2,
+  "title_en": "Robostus",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba629a"
+  },
+  "production_code": 206,
+  "air_date_fr": "2017-11-26",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Christelle Abgrall",
+  "episode_in_season": 8,
+  "episode_overall": 34,
+  "season": 2,
+  "title_en": "Gigantitan",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba629b"
+  },
+  "production_code": 213,
+  "air_date_fr": "2017-12-10",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 9,
+  "episode_overall": 35,
+  "season": 2,
+  "title_en": "The Dark Owl",
+  "title_fr": "Le Hibou Noir",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba629c"
+  },
+  "production_code": 203,
+  "air_date_fr": "2018-01-14",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 10,
+  "episode_overall": 36,
+  "season": 2,
+  "title_en": "Glaciator",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba629d"
+  },
+  "production_code": 212,
+  "air_date_fr": "2018-01-21",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 11,
+  "episode_overall": 37,
+  "season": 2,
+  "title_en": "Sapotis",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba629e"
+  },
+  "production_code": 210,
+  "air_date_fr": "2018-05-13",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Benoît Boucher",
+  "episode_in_season": 12,
+  "episode_overall": 38,
+  "season": 2,
+  "title_en": "Gorizilla",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Mélanie Duval",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba629f"
+  },
+  "production_code": 216,
+  "air_date_fr": "2018-05-20",
+  "air_date_us": "2018-03-30",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 13,
+  "episode_overall": 39,
+  "season": 2,
+  "title_en": "Captain Hardrock",
+  "title_fr": "Capitaine Hardrock",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Fred Lenoir",
+    "Jean-Remi Perrin",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a0"
+  },
+  "production_code": 215,
+  "air_date_fr": "2018-05-27",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 14,
+  "episode_overall": 40,
+  "season": 2,
+  "title_en": "Zombizou",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Wilfried Pain"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a1"
+  },
+  "production_code": 214,
+  "air_date_fr": "2018-06-03",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Benoît Boucher",
+  "episode_in_season": 15,
+  "episode_overall": 41,
+  "season": 2,
+  "title_en": "Syren",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a2"
+  },
+  "production_code": 209,
+  "air_date_fr": "2018-06-10",
+  "air_date_us": "2018-09-27",
+  "directed_by": "Thomas Astruc Christelle Abgrall Jeremy Paoletti",
+  "episode_in_season": 16,
+  "episode_overall": 42,
+  "season": 2,
+  "title_en": "Frightningale",
+  "title_fr": "[",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a3"
+  },
+  "production_code": 205,
+  "air_date_fr": "2018-06-17",
+  "air_date_us": "2018-09-13",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 17,
+  "episode_overall": 43,
+  "season": 2,
+  "title_en": "Troublemaker",
+  "title_fr": "L'insaisissable",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Nolwenn Pierre",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a4"
+  },
+  "production_code": 221,
+  "air_date_fr": "2018-09-23",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Benoît Boucher",
+  "episode_in_season": 18,
+  "episode_overall": 44,
+  "season": 2,
+  "title_en": "Anansi",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a5"
+  },
+  "production_code": 223,
+  "air_date_fr": "2018-09-30",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 19,
+  "episode_overall": 45,
+  "season": 2,
+  "title_en": "Sandboy",
+  "title_fr": "Le Marchand de Sable",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a6"
+  },
+  "production_code": 220,
+  "air_date_fr": "2018-10-07",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Benoît Boucher",
+  "episode_in_season": 20,
+  "episode_overall": 46,
+  "season": 2,
+  "title_en": "Reverser",
+  "title_fr": "Inverso",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc & Fred Lenoir"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a7"
+  },
+  "production_code": 217,
+  "air_date_fr": "2018-10-14",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Jeremy Paoletti",
+  "episode_in_season": 21,
+  "episode_overall": 47,
+  "season": 2,
+  "title_en": "Frozer",
+  "title_fr": "Le Patineur",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a8"
+  },
+  "production_code": 218,
+  "air_date_fr": "2018-10-21",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 22,
+  "episode_overall": 48,
+  "season": 2,
+  "title_en": "Style Queen (Queen's battle",
+  "title_fr": "– Part 1)",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62a9"
+  },
+  "production_code": 219,
+  "air_date_fr": "2018-10-21",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 23,
+  "episode_overall": 49,
+  "season": 2,
+  "title_en": "Queen Wasp (Queen's battle",
+  "title_fr": "– Part 2)",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62aa"
+  },
+  "production_code": 222,
+  "air_date_fr": "2018-10-28",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Benoît Boucher",
+  "episode_in_season": 24,
+  "episode_overall": 50,
+  "season": 2,
+  "title_en": "Malediktator",
+  "title_fr": "Maledikteur",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ab"
+  },
+  "production_code": 224,
+  "air_date_fr": "2018-11-18",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Jun Violet Jeremy Paoletti",
+  "episode_in_season": 25,
+  "episode_overall": 51,
+  "season": 2,
+  "title_en": "Catalyst (Heroes' Day",
+  "title_fr": "– Part 1)",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ac"
+  },
+  "production_code": 225,
+  "air_date_fr": "2018-11-18",
+  "air_date_us": "2018-12-14",
+  "directed_by": "Thomas Astruc Benoît Boucher Jun Violet",
+  "episode_in_season": 26,
+  "episode_overall": 52,
+  "season": 2,
+  "title_en": "Mayura (Heroes' Day",
+  "title_fr": "– Part 2)",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ad"
+  },
+  "production_code": 304,
+  "air_date_fr": "2019-04-14",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Jun Violet Benoît Boucher",
+  "episode_in_season": 1,
+  "episode_overall": 53,
+  "season": 3,
+  "title_en": "Backwarder",
+  "title_fr": "Rebrousse-Temps",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ae"
+  },
+  "production_code": 306,
+  "air_date_fr": "2019-04-21",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Jun Violet Lucie Gardes",
+  "episode_in_season": 2,
+  "episode_overall": 54,
+  "season": 3,
+  "title_en": "Weredad",
+  "title_fr": "Papa Garou",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62af"
+  },
+  "production_code": 301,
+  "air_date_fr": "2019-04-28",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet",
+  "episode_in_season": 3,
+  "episode_overall": 55,
+  "season": 3,
+  "title_en": "Chameleon",
+  "title_fr": "Caméléon",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b0"
+  },
+  "production_code": 302,
+  "air_date_fr": "2019-05-05",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 4,
+  "episode_overall": 56,
+  "season": 3,
+  "title_en": "Animaestro",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b1"
+  },
+  "production_code": 303,
+  "air_date_fr": "2019-05-12",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 5,
+  "episode_overall": 57,
+  "season": 3,
+  "title_en": "Bakerix",
+  "title_fr": "Boulangerix",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b2"
+  },
+  "production_code": 307,
+  "air_date_fr": "2019-05-19",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 6,
+  "episode_overall": 58,
+  "season": 3,
+  "title_en": "Silencer",
+  "title_fr": "Silence",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b3"
+  },
+  "production_code": 310,
+  "air_date_fr": "2019-05-26",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Nicolas Hess",
+  "episode_in_season": 7,
+  "episode_overall": 59,
+  "season": 3,
+  "title_en": "Oblivio",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Jean-Rémi Perrin",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b4"
+  },
+  "production_code": 317,
+  "air_date_fr": "2019-06-02",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 8,
+  "episode_overall": 60,
+  "season": 3,
+  "title_en": "Stormy Weather 2",
+  "title_fr": "Climatika 2",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b5"
+  },
+  "production_code": 305,
+  "air_date_fr": "2019-10-21",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Jun Violet Joanna Celse",
+  "episode_in_season": 9,
+  "episode_overall": 61,
+  "season": 3,
+  "title_en": "Reflekdoll",
+  "title_fr": "Poupéflekta",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b6"
+  },
+  "production_code": 308,
+  "air_date_fr": "2019-10-21",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 10,
+  "episode_overall": 62,
+  "season": 3,
+  "title_en": "Oni-Chan",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b7"
+  },
+  "production_code": 309,
+  "air_date_fr": "2019-10-22",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Jun Violet Christophe Yoshida",
+  "episode_in_season": 11,
+  "episode_overall": 63,
+  "season": 3,
+  "title_en": "Miraculer",
+  "title_fr": "Miraculeur",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Mélanie Duval",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b8"
+  },
+  "production_code": 321,
+  "air_date_fr": "2019-10-23",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Jun Violet",
+  "episode_in_season": 12,
+  "episode_overall": 64,
+  "season": 3,
+  "title_en": "The Puppeteer 2",
+  "title_fr": "La Marionnettiste 2",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62b9"
+  },
+  "production_code": 311,
+  "air_date_fr": "2019-10-24",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 13,
+  "episode_overall": 65,
+  "season": 3,
+  "title_en": "Desperada",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Wilfried Pain",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ba"
+  },
+  "production_code": 313,
+  "air_date_fr": "2019-10-25",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Christophe Yoshida",
+  "episode_in_season": 14,
+  "episode_overall": 66,
+  "season": 3,
+  "title_en": "Startrain",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62bb"
+  },
+  "production_code": 314,
+  "air_date_fr": "2019-10-27",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Charles Schnek",
+  "episode_in_season": 15,
+  "episode_overall": 67,
+  "season": 3,
+  "title_en": "Kwamibuster",
+  "title_fr": "Chasseuse de Kwamis",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62bc"
+  },
+  "production_code": 315,
+  "air_date_fr": "2019-10-28",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 16,
+  "episode_overall": 68,
+  "season": 3,
+  "title_en": "Feast",
+  "title_fr": "Festin",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62bd"
+  },
+  "production_code": 318,
+  "air_date_fr": "2019-10-29",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Jun Violet Cyril Adam",
+  "episode_in_season": 17,
+  "episode_overall": 69,
+  "season": 3,
+  "title_en": "Ikari Gozen",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62be"
+  },
+  "production_code": 319,
+  "air_date_fr": "2019-10-30",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Jun Violet Cyril Adam",
+  "episode_in_season": 18,
+  "episode_overall": 70,
+  "season": 3,
+  "title_en": "Timetagger",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62bf"
+  },
+  "production_code": 320,
+  "air_date_fr": "2019-10-31",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Nicolas Hess",
+  "episode_in_season": 19,
+  "episode_overall": 71,
+  "season": 3,
+  "title_en": "Party Crasher",
+  "title_fr": "Trouble Fête",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c0"
+  },
+  "production_code": 316,
+  "air_date_fr": "2019-11-03",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Manon Serda",
+  "episode_in_season": 20,
+  "episode_overall": 72,
+  "season": 3,
+  "title_en": "Gamer 2.0",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Sébastien Thibaudeau",
+    "Fred Lenoir"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c1"
+  },
+  "production_code": 322,
+  "air_date_fr": "2019-11-10",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 21,
+  "episode_overall": 73,
+  "season": 3,
+  "title_en": "Cat Blanc",
+  "title_fr": "Chat Blanc",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c2"
+  },
+  "production_code": 323,
+  "air_date_fr": "2019-11-17",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc",
+  "episode_in_season": 22,
+  "episode_overall": 74,
+  "season": 3,
+  "title_en": "Félix",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c3"
+  },
+  "production_code": 324,
+  "air_date_fr": "2019-11-24",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Isabelle Lemaux",
+  "episode_in_season": 23,
+  "episode_overall": 75,
+  "season": 3,
+  "title_en": "Ladybug",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c4"
+  },
+  "production_code": 312,
+  "air_date_fr": "2019-12-01",
+  "air_date_us": "2019-08-01",
+  "directed_by": "Thomas Astruc Jun Violet Joanna Celse",
+  "episode_in_season": 24,
+  "episode_overall": 76,
+  "season": 3,
+  "title_en": "Christmaster",
+  "title_fr": "[",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c5"
+  },
+  "production_code": 325,
+  "air_date_fr": "2019-12-08",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Nicolas Hess",
+  "episode_in_season": 25,
+  "episode_overall": 77,
+  "season": 3,
+  "title_en": "Heart Hunter (The Battle of the Miraculous",
+  "title_fr": "– Part 1)",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c6"
+  },
+  "production_code": 326,
+  "air_date_fr": "2019-12-08",
+  "air_date_us": "2020-02-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet",
+  "episode_in_season": 26,
+  "episode_overall": 78,
+  "season": 3,
+  "title_en": "Miracle Queen (The Battle of the Miraculous",
+  "title_fr": "– Part 2)",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Matthieu Choquet",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c7"
+  },
+  "production_code": 401,
+  "air_date_fr": "2021-04-11",
+  "air_date_us": "2021-06-21",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 1,
+  "episode_overall": 79,
+  "season": 4,
+  "title_en": "Truth",
+  "title_fr": "Vérité",
+  "us_viewers": 0.45,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c8"
+  },
+  "production_code": 402,
+  "air_date_fr": "2021-04-18",
+  "air_date_us": "2021-06-22",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 2,
+  "episode_overall": 80,
+  "season": 4,
+  "title_en": "Lies",
+  "title_fr": "Mensonge",
+  "us_viewers": 0.4,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62c9"
+  },
+  "production_code": 403,
+  "air_date_fr": "2021-04-25",
+  "air_date_us": "2021-06-23",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 3,
+  "episode_overall": 81,
+  "season": 4,
+  "title_en": "Gang of Secrets",
+  "title_fr": "Le Gang des Secrets",
+  "us_viewers": 0.49,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ca"
+  },
+  "production_code": 404,
+  "air_date_fr": "2021-05-23",
+  "air_date_us": "2021-06-24",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 4,
+  "episode_overall": 82,
+  "season": 4,
+  "title_en": "Mr. Pigeon 72",
+  "title_fr": "M. Pigeon 72",
+  "us_viewers": 0.52,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62cb"
+  },
+  "production_code": 406,
+  "air_date_fr": "2021-05-30",
+  "air_date_us": "2021-06-25",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 5,
+  "episode_overall": 83,
+  "season": 4,
+  "title_en": "Furious Fu",
+  "title_fr": "Fu Furieux",
+  "us_viewers": 0.48,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62cc"
+  },
+  "production_code": 407,
+  "air_date_fr": "2021-06-06",
+  "air_date_us": "2021-06-26",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 6,
+  "episode_overall": 84,
+  "season": 4,
+  "title_en": "Sole Crusher",
+  "title_fr": "Pirkell",
+  "us_viewers": 0.38,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62cd"
+  },
+  "production_code": 408,
+  "air_date_fr": "2021-06-13",
+  "air_date_us": "2021-07-03",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 7,
+  "episode_overall": 85,
+  "season": 4,
+  "title_en": "Queen Banana",
+  "title_fr": null,
+  "us_viewers": 0.27,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ce"
+  },
+  "production_code": 411,
+  "air_date_fr": "2021-06-20",
+  "air_date_us": "2021-07-10",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 8,
+  "episode_overall": 86,
+  "season": 4,
+  "title_en": "Guiltrip",
+  "title_fr": "Culpabysse",
+  "us_viewers": 0.39,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62cf"
+  },
+  "production_code": 412,
+  "air_date_fr": "2021-08-29",
+  "air_date_us": "2021-10-30",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 9,
+  "episode_overall": 87,
+  "season": 4,
+  "title_en": "Crocoduel",
+  "title_fr": null,
+  "us_viewers": 0.33,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d0"
+  },
+  "production_code": 413,
+  "air_date_fr": "2021-09-05",
+  "air_date_us": "2021-07-17",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 10,
+  "episode_overall": 88,
+  "season": 4,
+  "title_en": "Optigami",
+  "title_fr": null,
+  "us_viewers": 0.38,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d1"
+  },
+  "production_code": 414,
+  "air_date_fr": "2021-09-12",
+  "air_date_us": "2021-07-24",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 11,
+  "episode_overall": 89,
+  "season": 4,
+  "title_en": "Sentibubbler",
+  "title_fr": "Sentibulleur",
+  "us_viewers": 0.37,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d2"
+  },
+  "production_code": 417,
+  "air_date_fr": "2021-09-19",
+  "air_date_us": "2021-07-31",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 12,
+  "episode_overall": 90,
+  "season": 4,
+  "title_en": "Rocketear",
+  "title_fr": "Larme Ultime",
+  "us_viewers": 0.34,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d3"
+  },
+  "production_code": 410,
+  "air_date_fr": "2021-09-26",
+  "air_date_us": "2021-08-14",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 13,
+  "episode_overall": 91,
+  "season": 4,
+  "title_en": "Mega Leech",
+  "title_fr": "Sangsure",
+  "us_viewers": 0.39,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d4"
+  },
+  "production_code": 418,
+  "air_date_fr": "2021-10-03",
+  "air_date_us": "2021-08-07",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 14,
+  "episode_overall": 92,
+  "season": 4,
+  "title_en": "Wishmaker",
+  "title_fr": "Exauceur",
+  "us_viewers": 0.32,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d5"
+  },
+  "production_code": 416,
+  "air_date_fr": "2021-10-10",
+  "air_date_us": "2021-11-13",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 15,
+  "episode_overall": 93,
+  "season": 4,
+  "title_en": "Hack-San",
+  "title_fr": null,
+  "us_viewers": 0.32,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d6"
+  },
+  "production_code": 419,
+  "air_date_fr": "2021-10-17",
+  "air_date_us": "2021-10-16",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 16,
+  "episode_overall": 94,
+  "season": 4,
+  "title_en": "Simpleman",
+  "title_fr": "Simplificator",
+  "us_viewers": 0.38,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d7"
+  },
+  "production_code": 415,
+  "air_date_fr": "2021-10-24",
+  "air_date_us": "2021-11-06",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 17,
+  "episode_overall": 95,
+  "season": 4,
+  "title_en": "Glaciator 2",
+  "title_fr": null,
+  "us_viewers": 0.4,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d8"
+  },
+  "production_code": 421,
+  "air_date_fr": "2021-10-31",
+  "air_date_us": "2021-10-23",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 18,
+  "episode_overall": 96,
+  "season": 4,
+  "title_en": "Dearest Family",
+  "title_fr": "Chère Famille",
+  "us_viewers": 0.35,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62d9"
+  },
+  "production_code": 422,
+  "air_date_fr": "2021-11-07",
+  "air_date_us": "2021-11-27",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 19,
+  "episode_overall": 97,
+  "season": 4,
+  "title_en": "Ephemeral",
+  "title_fr": "Éphémère",
+  "us_viewers": 0.39,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62da"
+  },
+  "production_code": 409,
+  "air_date_fr": "2021-11-14",
+  "air_date_us": "2021-11-20",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 20,
+  "episode_overall": 98,
+  "season": 4,
+  "title_en": "Gabriel Agreste",
+  "title_fr": null,
+  "us_viewers": 0.26,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62db"
+  },
+  "production_code": 405,
+  "air_date_fr": "2022-02-13",
+  "air_date_us": "2022-02-05",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 21,
+  "episode_overall": 99,
+  "season": 4,
+  "title_en": "Psycomedian",
+  "title_fr": "Psycomédien",
+  "us_viewers": 0.25,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62dc"
+  },
+  "production_code": 423,
+  "air_date_fr": "2022-02-20",
+  "air_date_us": "2022-02-19",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 22,
+  "episode_overall": 100,
+  "season": 4,
+  "title_en": "Kuro Neko",
+  "title_fr": null,
+  "us_viewers": 0.31,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62dd"
+  },
+  "production_code": 424,
+  "air_date_fr": "2022-02-27",
+  "air_date_us": "2022-02-26",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 23,
+  "episode_overall": 101,
+  "season": 4,
+  "title_en": "Penalteam",
+  "title_fr": null,
+  "us_viewers": 0.3,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62de"
+  },
+  "production_code": 420,
+  "air_date_fr": "2022-03-06",
+  "air_date_us": "2022-02-12",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 24,
+  "episode_overall": 102,
+  "season": 4,
+  "title_en": "Qilin",
+  "title_fr": null,
+  "us_viewers": 0.3,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62df"
+  },
+  "production_code": 425,
+  "air_date_fr": "2022-03-13",
+  "air_date_us": "2022-03-05",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 25,
+  "episode_overall": 103,
+  "season": 4,
+  "title_en": "Risk (Shadow Moth's Final Attack",
+  "title_fr": "– Part 1)",
+  "us_viewers": 0.26,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e0"
+  },
+  "production_code": 426,
+  "air_date_fr": "2022-03-13",
+  "air_date_us": "2022-03-12",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 26,
+  "episode_overall": 104,
+  "season": 4,
+  "title_en": "Strikeback (Shadow Moth's Final Attack",
+  "title_fr": "– Part 2)",
+  "us_viewers": 0.24,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e1"
+  },
+  "production_code": 501,
+  "air_date_fr": "2022-10-17",
+  "air_date_us": "2022-10-08",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 1,
+  "episode_overall": 105,
+  "season": 5,
+  "title_en": "Evolution",
+  "title_fr": "Évolution",
+  "us_viewers": 0.21,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e2"
+  },
+  "production_code": 502,
+  "air_date_fr": "2022-10-25",
+  "air_date_us": "2022-10-15",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 2,
+  "episode_overall": 106,
+  "season": 5,
+  "title_en": "Multiplication",
+  "title_fr": null,
+  "us_viewers": 0.26,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e3"
+  },
+  "production_code": 503,
+  "air_date_fr": "2022-10-26",
+  "air_date_us": "2022-10-22",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 3,
+  "episode_overall": 107,
+  "season": 5,
+  "title_en": "Destruction",
+  "title_fr": null,
+  "us_viewers": 0.26,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e4"
+  },
+  "production_code": 504,
+  "air_date_fr": "2022-10-27",
+  "air_date_us": "2022-10-29",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 4,
+  "episode_overall": 108,
+  "season": 5,
+  "title_en": "Jubilation",
+  "title_fr": null,
+  "us_viewers": 0.23,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e5"
+  },
+  "production_code": 506,
+  "air_date_fr": "2022-10-28",
+  "air_date_us": "2022-11-12",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 5,
+  "episode_overall": 109,
+  "season": 5,
+  "title_en": "Determination",
+  "title_fr": "Détermination",
+  "us_viewers": 0.28,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e6"
+  },
+  "production_code": 507,
+  "air_date_fr": "2022-10-31",
+  "air_date_us": "2022-11-19",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 6,
+  "episode_overall": 110,
+  "season": 5,
+  "title_en": "Passion",
+  "title_fr": null,
+  "us_viewers": 0.31,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e7"
+  },
+  "production_code": 508,
+  "air_date_fr": "2022-11-01",
+  "air_date_us": "2022-11-26",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 7,
+  "episode_overall": 111,
+  "season": 5,
+  "title_en": "Reunion",
+  "title_fr": "Réunion",
+  "us_viewers": 0.23,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e8"
+  },
+  "production_code": 505,
+  "air_date_fr": "2022-11-02",
+  "air_date_us": "2022-11-05",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 8,
+  "episode_overall": 112,
+  "season": 5,
+  "title_en": "Illusion",
+  "title_fr": null,
+  "us_viewers": 0.27,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62e9"
+  },
+  "production_code": 509,
+  "air_date_fr": "2022-11-03",
+  "air_date_us": "2022-12-03",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 9,
+  "episode_overall": 113,
+  "season": 5,
+  "title_en": "Elation",
+  "title_fr": "Exaltation",
+  "us_viewers": 0.3,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ea"
+  },
+  "production_code": 510,
+  "air_date_fr": "2023-04-02",
+  "air_date_us": "2023-04-22",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 10,
+  "episode_overall": 114,
+  "season": 5,
+  "title_en": "Transmission (The Kwamis' Choice",
+  "title_fr": "– Part 1)",
+  "us_viewers": 0.19,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62eb"
+  },
+  "production_code": 511,
+  "air_date_fr": "2023-04-02",
+  "air_date_us": "2023-04-22",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 11,
+  "episode_overall": 115,
+  "season": 5,
+  "title_en": "Deflagration (The Kwamis' Choice",
+  "title_fr": "– Part 2)",
+  "us_viewers": 0.17,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ec"
+  },
+  "production_code": 512,
+  "air_date_fr": "2023-04-09",
+  "air_date_us": "2023-04-29",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 12,
+  "episode_overall": 116,
+  "season": 5,
+  "title_en": "Perfection",
+  "title_fr": null,
+  "us_viewers": 0.17,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ed"
+  },
+  "production_code": 513,
+  "air_date_fr": "2023-04-16",
+  "air_date_us": "2023-05-06",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 13,
+  "episode_overall": 117,
+  "season": 5,
+  "title_en": "Migration",
+  "title_fr": null,
+  "us_viewers": 0.13,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ee"
+  },
+  "production_code": 514,
+  "air_date_fr": "2023-04-16",
+  "air_date_us": "2023-05-13",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 14,
+  "episode_overall": 118,
+  "season": 5,
+  "title_en": "Derision",
+  "title_fr": "Dérision",
+  "us_viewers": 0.2,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ef"
+  },
+  "production_code": 515,
+  "air_date_fr": "2023-04-23",
+  "air_date_us": "2023-06-17",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 15,
+  "episode_overall": 119,
+  "season": 5,
+  "title_en": "Intuition",
+  "title_fr": null,
+  "us_viewers": 0.11,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f0"
+  },
+  "production_code": 516,
+  "air_date_fr": "2023-04-30",
+  "air_date_us": "2023-06-24",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 16,
+  "episode_overall": 120,
+  "season": 5,
+  "title_en": "Protection",
+  "title_fr": null,
+  "us_viewers": 0.16,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f1"
+  },
+  "production_code": 517,
+  "air_date_fr": "2023-05-07",
+  "air_date_us": "2023-07-01",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 17,
+  "episode_overall": 121,
+  "season": 5,
+  "title_en": "Adoration",
+  "title_fr": null,
+  "us_viewers": 0.1,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f2"
+  },
+  "production_code": 518,
+  "air_date_fr": "2023-05-14",
+  "air_date_us": "2023-07-08",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 18,
+  "episode_overall": 122,
+  "season": 5,
+  "title_en": "Emotion",
+  "title_fr": "Émotion",
+  "us_viewers": 0.15,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f3"
+  },
+  "production_code": 527,
+  "air_date_fr": "2023-09-10",
+  "air_date_us": "2023-09-17",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 19,
+  "episode_overall": 123,
+  "season": 5,
+  "title_en": "Action",
+  "title_fr": null,
+  "us_viewers": 0.11,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f4"
+  },
+  "production_code": 519,
+  "air_date_fr": "2023-10-23",
+  "air_date_us": "2023-07-15",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 20,
+  "episode_overall": 124,
+  "season": 5,
+  "title_en": "Pretension",
+  "title_fr": "Prétention",
+  "us_viewers": 0.15,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f5"
+  },
+  "production_code": 520,
+  "air_date_fr": "2023-10-24",
+  "air_date_us": "2023-07-19",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 21,
+  "episode_overall": 125,
+  "season": 5,
+  "title_en": "Revelation",
+  "title_fr": "Révélation",
+  "us_viewers": 0.13,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f6"
+  },
+  "production_code": 521,
+  "air_date_fr": "2023-10-25",
+  "air_date_us": "2023-07-29",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 22,
+  "episode_overall": 126,
+  "season": 5,
+  "title_en": "Confrontation",
+  "title_fr": null,
+  "us_viewers": 0.16,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f7"
+  },
+  "production_code": 522,
+  "air_date_fr": "2023-10-26",
+  "air_date_us": "2023-08-05",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 23,
+  "episode_overall": 127,
+  "season": 5,
+  "title_en": "Collusion",
+  "title_fr": null,
+  "us_viewers": 0.17,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f8"
+  },
+  "production_code": 523,
+  "air_date_fr": "2023-10-27",
+  "air_date_us": "2023-08-12",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 24,
+  "episode_overall": 128,
+  "season": 5,
+  "title_en": "Revolution",
+  "title_fr": "Révolution",
+  "us_viewers": 0.15,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62f9"
+  },
+  "production_code": 524,
+  "air_date_fr": "2023-10-31",
+  "air_date_us": "2023-08-19",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 25,
+  "episode_overall": 129,
+  "season": 5,
+  "title_en": "Representation",
+  "title_fr": "Représentation",
+  "us_viewers": 0.16,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62fa"
+  },
+  "production_code": 525,
+  "air_date_fr": "2023-11-01",
+  "air_date_us": "2023-08-26",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 26,
+  "episode_overall": 130,
+  "season": 5,
+  "title_en": "Conformation (The Final Day",
+  "title_fr": "– Part 1)",
+  "us_viewers": 0.16,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62fb"
+  },
+  "production_code": 526,
+  "air_date_fr": "2023-11-01",
+  "air_date_us": "2023-09-02",
+  "directed_by": "Thomas Astruc Wilfried Pain Jun Violet Cyril Adam Nicolas Hess",
+  "episode_in_season": 27,
+  "episode_overall": 131,
+  "season": 5,
+  "title_en": "Re-creation (The Final Day",
+  "title_fr": "– Part 2)",
+  "us_viewers": 0.19,
+  "written_by": [
+    "Thomas Astruc",
+    "Mélanie Duval",
+    "Fred Lenoir",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62fc"
+  },
+  "production_code": 602,
+  "air_date_fr": "2025-03-23",
+  "air_date_us": "2025-01-25",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 1,
+  "episode_overall": 132,
+  "season": 6,
+  "title_en": "The Illustrhater",
+  "title_fr": "Dessinatriste",
+  "us_viewers": 0.21,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Caroline Torelli"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62fd"
+  },
+  "production_code": 603,
+  "air_date_fr": "2025-03-23",
+  "air_date_us": "2025-02-01",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 2,
+  "episode_overall": 133,
+  "season": 6,
+  "title_en": "Sublimation",
+  "title_fr": null,
+  "us_viewers": 0.17,
+  "written_by": [
+    "Thomas Astruc",
+    "Jean-Rémi Perrin",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62fe"
+  },
+  "production_code": 605,
+  "air_date_fr": "2025-03-26",
+  "air_date_us": "2025-02-15",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 3,
+  "episode_overall": 134,
+  "season": 6,
+  "title_en": "Werepapas",
+  "title_fr": "Papys Garous",
+  "us_viewers": 0.15,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba62ff"
+  },
+  "production_code": 604,
+  "air_date_fr": "2025-04-02",
+  "air_date_us": "2025-02-08",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 4,
+  "episode_overall": 135,
+  "season": 6,
+  "title_en": "Daddycop",
+  "title_fr": null,
+  "us_viewers": 0.19,
+  "written_by": [
+    "Thomas Astruc",
+    "Pierre Doublier",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6300"
+  },
+  "production_code": 611,
+  "air_date_fr": "2025-04-09",
+  "air_date_us": "2025-04-19",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 5,
+  "episode_overall": 136,
+  "season": 6,
+  "title_en": "Revelator",
+  "title_fr": null,
+  "us_viewers": 0.16,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Caroline Torelli"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6301"
+  },
+  "production_code": 601,
+  "air_date_fr": "2025-04-16",
+  "air_date_us": "2025-04-26",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 6,
+  "episode_overall": 137,
+  "season": 6,
+  "title_en": "Climatiqueen",
+  "title_fr": null,
+  "us_viewers": 0.18,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6302"
+  },
+  "production_code": 607,
+  "air_date_fr": "2025-04-23",
+  "air_date_us": "2025-06-07",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 7,
+  "episode_overall": 138,
+  "season": 6,
+  "title_en": "El Toro de Piedra",
+  "title_fr": null,
+  "us_viewers": 0.14,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Caroline Torelli"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6303"
+  },
+  "production_code": 615,
+  "air_date_fr": "2025-04-30",
+  "air_date_us": "2025-06-14",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 8,
+  "episode_overall": 139,
+  "season": 6,
+  "title_en": "The Ruler",
+  "title_fr": "La Redresseuse",
+  "us_viewers": 0.17,
+  "written_by": [
+    "Thomas Astruc",
+    "Pierre Doublier",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6304"
+  },
+  "production_code": 609,
+  "air_date_fr": "2025-09-24",
+  "air_date_us": "2025-09-27",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 9,
+  "episode_overall": 140,
+  "season": 6,
+  "title_en": "Mister Agreste",
+  "title_fr": "Monsieur Agreste",
+  "us_viewers": 0.19,
+  "written_by": [
+    "Thomas Astruc",
+    "Pierre Doublier",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6305"
+  },
+  "production_code": 606,
+  "air_date_fr": "2025-10-01",
+  "air_date_us": "2025-10-04",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 10,
+  "episode_overall": 141,
+  "season": 6,
+  "title_en": "Sleeping Syren",
+  "title_fr": "Princesse Syren",
+  "us_viewers": 0.17,
+  "written_by": [
+    "Camélia Acef",
+    "Thomas Astruc",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6306"
+  },
+  "production_code": 612,
+  "air_date_fr": "2025-10-08",
+  "air_date_us": "2025-11-15",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 11,
+  "episode_overall": 142,
+  "season": 6,
+  "title_en": "Wreckless Driver",
+  "title_fr": "Psyconductrice",
+  "us_viewers": 0.16,
+  "written_by": [
+    "Camélia Acef",
+    "Thomas Astruc",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6307"
+  },
+  "production_code": 610,
+  "air_date_fr": "2025-10-15",
+  "air_date_us": "2025-10-11",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 12,
+  "episode_overall": 143,
+  "season": 6,
+  "title_en": "The Dark Castle",
+  "title_fr": "Le Château Noir",
+  "us_viewers": 0.18,
+  "written_by": [
+    "Thomas Astruc",
+    "Manuel Meyre",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6308"
+  },
+  "production_code": 613,
+  "air_date_fr": "2025-10-22",
+  "air_date_us": "2025-11-22",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 13,
+  "episode_overall": 144,
+  "season": 6,
+  "title_en": "Yaksi Gozen",
+  "title_fr": null,
+  "us_viewers": 0.21,
+  "written_by": [
+    "Thomas Astruc",
+    "Wilfried Pain",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6309"
+  },
+  "production_code": 616,
+  "air_date_fr": "2025-10-29",
+  "air_date_us": "2026-02-28",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 14,
+  "episode_overall": 145,
+  "season": 6,
+  "title_en": "Noe",
+  "title_fr": "Noé",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Caroline Torelli"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba630a"
+  },
+  "production_code": 614,
+  "air_date_fr": "2025-11-12",
+  "air_date_us": "2026-03-07",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 15,
+  "episode_overall": 146,
+  "season": 6,
+  "title_en": "Grendiaper",
+  "title_fr": "Couchorak",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Chloé Paye",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba630b"
+  },
+  "production_code": 608,
+  "air_date_fr": "2025-11-19",
+  "air_date_us": "2026-03-14",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 16,
+  "episode_overall": 147,
+  "season": 6,
+  "title_en": "Vampigami",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Pierre Doublier",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba630c"
+  },
+  "production_code": 617,
+  "air_date_fr": "2026-03-25",
+  "air_date_us": "2026-03-21",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 17,
+  "episode_overall": 148,
+  "season": 6,
+  "title_en": "A Fairy Good Night",
+  "title_fr": "La Fée de Beaux Rêves",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Manuel Meyre",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba630d"
+  },
+  "production_code": 620,
+  "air_date_fr": "2026-04-01",
+  "air_date_us": "2026-04-25",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 18,
+  "episode_overall": 149,
+  "season": 6,
+  "title_en": "Heartfixer",
+  "title_fr": "Renverse-cœurs",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Pierre Doublier",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba630e"
+  },
+  "production_code": 622,
+  "air_date_fr": "2026-04-08",
+  "air_date_us": "2026-03-28",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 19,
+  "episode_overall": 150,
+  "season": 6,
+  "title_en": "Lady Chaos",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Chloé Paye",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba630f"
+  },
+  "production_code": 623,
+  "air_date_fr": "2026-04-15",
+  "air_date_us": "2026-04-18",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 20,
+  "episode_overall": 151,
+  "season": 6,
+  "title_en": "Sadnansi",
+  "title_fr": "Tristanansi",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Caroline Torelli"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6310"
+  },
+  "production_code": 619,
+  "air_date_fr": "2026-04-22",
+  "air_date_us": "2026-04-25",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 21,
+  "episode_overall": 152,
+  "season": 6,
+  "title_en": "Riginarazione",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Chloé Paye",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6311"
+  },
+  "production_code": 621,
+  "air_date_fr": "2026-04-29",
+  "air_date_us": "2026-07-18",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 22,
+  "episode_overall": 153,
+  "season": 6,
+  "title_en": "The Chained Titans",
+  "title_fr": "Les Titans Chaînés",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Manuel Meyre",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6312"
+  },
+  "production_code": 618,
+  "air_date_fr": "2026-09-27",
+  "air_date_us": "2026-07-11",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 23,
+  "episode_overall": 154,
+  "season": 6,
+  "title_en": "The Dirtifiers",
+  "title_fr": "Les Crassetastrophes",
+  "us_viewers": null,
+  "written_by": [
+    "Camélia Acef",
+    "Thomas Astruc",
+    "Chloé Paye",
+    "Caroline Torelli",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6313"
+  },
+  "production_code": 624,
+  "air_date_fr": "2026-09-27",
+  "air_date_us": "2026-07-25",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 24,
+  "episode_overall": 155,
+  "season": 6,
+  "title_en": "Queen of the Dreadzone",
+  "title_fr": "La Reine de Frayeurville",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Pierre Doublier",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6314"
+  },
+  "production_code": 625,
+  "air_date_fr": "2026-10-04",
+  "air_date_us": "2026-08-01",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 25,
+  "episode_overall": 156,
+  "season": 6,
+  "title_en": "Secret Protocol",
+  "title_fr": "Protocole Secret",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Pierre Doublier",
+    "Manuel Meyre",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6315"
+  },
+  "production_code": 626,
+  "air_date_fr": "2026-10-11",
+  "air_date_us": "2026-08-08",
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 26,
+  "episode_overall": 157,
+  "season": 6,
+  "title_en": "Nemesis",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Camélia Acef",
+    "Thomas Astruc",
+    "Chloé Paye",
+    "Caroline Torelli",
+    "Sébastien Thibaudeau"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6316"
+  },
+  "production_code": 701,
+  "air_date_fr": "2026-11-01",
+  "air_date_us": null,
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 1,
+  "episode_overall": 158,
+  "season": 7,
+  "title_en": "Replay Value (The Right Time - Part 1)",
+  "title_fr": "Rediffuzion (Le Bon Moment - 1ère Partie)",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Manuel Meyre",
+    "Pierre Doublier"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6317"
+  },
+  "production_code": 702,
+  "air_date_fr": "2026-11-01",
+  "air_date_us": null,
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 2,
+  "episode_overall": 159,
+  "season": 7,
+  "title_en": "Chrysalis (The Right Time - Part 2)",
+  "title_fr": "Chrysalis (Le Bon Moment - 2ème Partie)",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Manuel Meyre",
+    "Pierre Doublier"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6318"
+  },
+  "production_code": 703,
+  "air_date_fr": "2026-11-08",
+  "air_date_us": null,
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 3,
+  "episode_overall": 160,
+  "season": 7,
+  "title_en": "Dislove",
+  "title_fr": "Désamour",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Caroline Torelli",
+    "Manuel Meyre"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba6319"
+  },
+  "production_code": 704,
+  "air_date_fr": "2026-11-15",
+  "air_date_us": null,
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 4,
+  "episode_overall": 161,
+  "season": 7,
+  "title_en": "Manageman",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Nolwenn Pierre"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba631a"
+  },
+  "production_code": 705,
+  "air_date_fr": "2026-11-22",
+  "air_date_us": null,
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 5,
+  "episode_overall": 162,
+  "season": 7,
+  "title_en": "Marinette Dupain-Cheng",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Chloé Paye",
+    "Pierre Doublier"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba631b"
+  },
+  "production_code": 706,
+  "air_date_fr": "2026-11-29",
+  "air_date_us": null,
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 6,
+  "episode_overall": 163,
+  "season": 7,
+  "title_en": "Glaciator Extreme",
+  "title_fr": "Glaciator Extrême",
+  "us_viewers": null,
+  "written_by": [
+    "Thomas Astruc",
+    "Sébastien Thibaudeau",
+    "Chloé Paye",
+    "Caroline Torelli"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba631c"
+  },
+  "production_code": 707,
+  "air_date_fr": "2026-12-06",
+  "air_date_us": null,
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 7,
+  "episode_overall": 164,
+  "season": 7,
+  "title_en": "Camilo",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "TBA"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba631d"
+  },
+  "production_code": 708,
+  "air_date_fr": null,
+  "air_date_us": null,
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 8,
+  "episode_overall": 165,
+  "season": 7,
+  "title_en": "La Piedra del Toro",
+  "title_fr": null,
+  "us_viewers": null,
+  "written_by": [
+    "TBA"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f35504f5780cbefba631e"
+  },
+  "production_code": 709,
+  "air_date_fr": null,
+  "air_date_us": null,
+  "directed_by": "Thomas Astruc Wilfried Pain",
+  "episode_in_season": 9,
+  "episode_overall": 166,
+  "season": 7,
+  "title_en": "Shh!",
+  "title_fr": "Chut!",
+  "us_viewers": null,
+  "written_by": [
+    "TBA"
+  ]
+}]
