@@ -1,4 +1,4 @@
-# Proyecto final DAPAD — Episodios de Miraculous Ladybug
+# Proyecto final DAPAD — La API MILAGROSA DE LADYBUG
 
 Sistema de extracción, procesamiento y consulta de los episodios de
 *Miraculous: Tales of Ladybug & Cat Noir* desde Wikipedia, en 3 aplicaciones
